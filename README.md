@@ -4,7 +4,7 @@ A 45-second, convention-floor 1v1 rhythm tug-of-war arcade game inspired by Clou
 
 ## Live Demo
 Play directly in your browser (no installation required):  
-`https://github.io`
+[https://christianlloydcasicas-lab.github.io/cloud9-reverse-sweep/](https://christianlloydcasicas-lab.github.io/cloud9-reverse-sweep/)
 
 ## Key Features
 - **1v1 Local Booth Duel & Solo CPU Bot Mode (`B` key):** Two players share one keyboard (`A / S / D` vs. `J / K / L`) in a 45-second tug-of-war battle, or toggle CPU Bot mode for solo play.
@@ -19,7 +19,7 @@ Play directly in your browser (no installation required):
 | :--- | :--- | :--- |
 | **Player 1 (Left — Cloud9 Blue)** | `A`, `S`, `D` | `W` |
 | **Player 2 (Right)** | `J`, `K`, `L` | `I` |
-| **System / Booth Controls** | `SPACE` (Start / Reset) | `B` (Toggle 1v1 / CPU Bot) |
+| **System / Booth Controls** | `SPACE` (Start / Reset) | `B` (1v1 / Bot) | `M` (Mute Audio) |
 
 ## Built With
 - **JetBrains WebStorm 2026.3.2 & JetBrains Air** (see `AI_SHOWCASE.md` for our AI-powered workflow story)
