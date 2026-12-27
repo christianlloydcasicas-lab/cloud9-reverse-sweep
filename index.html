@@ -4,8 +4,41 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cloud9: Reverse Sweep</title>
-    <style>*{box-sizing:border-box;margin:0;padding:0}body{color:#fff;background:#060b14;flex-direction:column;justify-content:center;align-items:center;height:100vh;font-family:Segoe UI,system-ui,sans-serif;display:flex;overflow:hidden}canvas{background:radial-gradient(circle,#0d1b2a 0%,#050911 100%);border:2px solid #00aeef;border-radius:12px;box-shadow:0 0 35px #00aeef59}.controls-bar{color:#94a3b8;gap:24px;margin-top:12px;font-size:14px;display:flex}span.key{color:#38bdf8;background:#1e293b;border:1px solid #334155;border-radius:4px;padding:2px 7px;font-weight:700}</style>
-    <script type="module" crossorigin src="./assets/index-Cus2quL3.js"></script>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #060b14;
+        color: #ffffff;
+        font-family: 'Segoe UI', system-ui, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        overflow: hidden;
+      }
+      canvas {
+        border: 2px solid #00aeef;
+        border-radius: 12px;
+        box-shadow: 0 0 35px rgba(0, 174, 239, 0.35);
+        background: radial-gradient(circle at center, #0d1b2a 0%, #050911 100%);
+      }
+      .controls-bar {
+        margin-top: 12px;
+        font-size: 14px;
+        color: #94a3b8;
+        display: flex;
+        gap: 24px;
+      }
+      span.key {
+        background: #1e293b;
+        color: #38bdf8;
+        padding: 2px 7px;
+        border-radius: 4px;
+        font-weight: bold;
+        border: 1px solid #334155;
+      }
+    </style>
   </head>
   <body>
     <canvas id="gameCanvas" width="1000" height="520"></canvas>
@@ -14,5 +47,6 @@
       <div><strong>System:</strong> <span class="key">SPACE</span> Start/Reset | <span class="key">B</span> Toggle CPU Bot | <span class="key">M</span> Toggle Booth Audio</div>
       <div><strong>P2 (Right):</strong> <span class="key">J</span> <span class="key">K</span> <span class="key">L</span> Hit | <span class="key">I</span> Overdrive</div>
     </div>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
